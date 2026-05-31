@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.w3.org/1999/xhtml">
+
+<head>
+    <meta charset="UTF-8">
+    <title>aboutUs</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.13.1/bootstrap-icons.svg">
+    <style type="text/css">
+        .intro-section {
+            background-color: #007bff;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-dark" data-bs-theme="dark">
+        <div class="container-fluid">
+            <a class="navbar-brand me-5" th:href="@{/home}">Ecommerce App</a>
+            <button aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"
+                class="navbar-toggler" data-bs-target="#navbarSupportedContent" data-bs-toggle="collapse" type="button">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item me-5">
+                        <a aria-current="page" class="nav-link active" th:href="@{/home}">Home</a>
+                    </li>
+
+                    <li class="nav-item me-5">
+                        <a class="nav-link" th:href="@{aboutUs}">About Us</a>
+                    <li class="nav-item me-5">
+                        <a class="nav-link" th:href="@{/products}">Products</a>
+                    </li>
+                    <li class="nav-item me-5">
+                        <a class="nav-link" th:href="@{/contactUs}">Contact Us</a>
+                    </li>
+
+
+                </ul>
+                <form class="d-flex" role="search">
+                    <a th:href="@{/login}" class="btn btn-success"> Login</a>
+                </form>
+            </div>
+        </div>
+    </nav>
+    <!-- Introduction header -->
+    <section class="intro-section">
+        <div class="container">
+            <h1>
+                Welcome to my website
+            </h1>
+            <p class="lead">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                dolore magna aliqua.
+            </p>
+        </div>
+    </section>
+    <!-- About Us -->
+    <section class="py-5">
+        <div class="row">
+            <div class="col-lg-6">
+                <h1>About Us</h1>
+                <p class="lead">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
+                    et
+                    dolore magna aliqua.
+                </p>
+            </div>
+            <div class="col-lg-6 text-center">
+                <i class="bi bi-buildings"></i>
+            </div>
+        </div>
+    </section>
+    <section class="intro-section">
+        <div class="container">
+            <h1>
+                Welcome to my website
+            </h1>
+            <p class="lead">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                dolore magna aliqua.
+            </p>
+        </div>
+    </section>
+    <!-- JavaScript for Bootstrap 5 -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
